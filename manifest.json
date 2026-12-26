@@ -1,0 +1,27 @@
+{
+  "name": "スキマシゴト｜空き時間の仕事わりふり",
+  "short_name": "スキマシゴト",
+  "description": "仕事を5分・15分・じっくりに分けて書いておくと、空きコマ・放課後にしめ切りと大事さの順で自動ではめこみ。いま何分ある？でできる仕事を表示。集中タイマー・持ち越し・記録も。",
+  "id": "/sukima-shigoto/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0d9488",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
